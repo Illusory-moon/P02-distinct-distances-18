@@ -1,0 +1,38 @@
+{
+  "status": "finished",
+  "running": true,
+  "state_dir": "E:\\The-Unlit-Atlas\\problems\\P02-distinct-distances-18\\runner\\state",
+  "n": 18,
+  "k": 15,
+  "nodes_done": 2996439457703,
+  "total_nodes_estimate": 2960000000000.0,
+  "percent": 101.23106276023648,
+  "solutions": 0,
+  "solutions_verified": 0,
+  "shards_committed": 404817,
+  "shards_total_seen": 407698,
+  "pending": {},
+  "wall_seconds": 828029.0557663441,
+  "rate_nodes_per_second": 3618761.246161566,
+  "rate_per_core": 611356.6919692724,
+  "eta_seconds": -10069.594323651905,
+  "ledger_lines": 441255,
+  "ledger_bad_lines": 0,
+  "first_ts": "2026-12-08T10:14:35",
+  "last_ts": "2026-12-18T00:15:04",
+  "coverage": {
+    "violations": 0,
+    "holes": 0,
+    "open": 0,
+    "detail": {
+      "violations": [],
+      "holes": [],
+      "open": []
+    }
+  },
+  "workers": 6,
+  "active_workers": 0,
+  "last_error": null,
+  "generated_at": "2026-12-18T00:15:10",
+  "generated_at_epoch": 1797524110.403326
+}

@@ -1,0 +1,415 @@
+{
+  "label": "HEURISTIC",
+  "grid_collision_rates": {
+    "distance_count": 147,
+    "shared_collisions": 169052,
+    "disjoint_collisions": 15552251,
+    "p_shared": 0.010033371768912667,
+    "p_disjoint": 0.011502038240031568
+  },
+  "model_sensitivity": [
+    {
+      "multiplier": 1.15,
+      "estimated_nodes": 2226532767414.26,
+      "days_at_measured_rate": 11.443675299321674
+    },
+    {
+      "multiplier": 1.0,
+      "estimated_nodes": 6615703202621.683,
+      "days_at_measured_rate": 34.0026252635873
+    },
+    {
+      "multiplier": 0.85,
+      "estimated_nodes": 24892928629975.14,
+      "days_at_measured_rate": 127.94179212617117
+    }
+  ],
+  "tree_estimate": 8835626465304.17,
+  "standard_error": 123359726428.71355,
+  "predicted_days": 45.41232979582811,
+  "control_9": {
+    "actual": 663153,
+    "estimate": 670226.2334308074,
+    "standard_error": 7360.231836879186
+  },
+  "sprint": {
+    "18": {
+      "nodes_per_second": 2251903.7375984713,
+      "best_legal": 14,
+      "best_conflicts": 3,
+      "best_candidate_log": "sprint15_18x18.jsonl",
+      "supplemental": {
+        "pilot15": {
+          "work": {
+            "branch": 34551808,
+            "repair": 109328384
+          },
+          "minimum_conflicts": 5,
+          "site_trials": 0
+        },
+        "pilot15_all": {
+          "work": {
+            "branch": 27695104,
+            "repair": 74752000,
+            "neighborhood": 51095552
+          },
+          "minimum_conflicts": 5,
+          "site_trials": 0
+        },
+        "pilot_tabu15": {
+          "work": {
+            "tabu": 1953792
+          },
+          "minimum_conflicts": 3,
+          "site_trials": 191364064
+        },
+        "tabu15": {
+          "work": {
+            "tabu": 105676800
+          },
+          "minimum_conflicts": 3,
+          "site_trials": 10178268390
+        }
+      },
+      "work": {
+        "branch": 12082534400,
+        "repair": 35559591936,
+        "neighborhood": 23667658752
+      },
+      "wall_seconds": 5365.475529999938,
+      "branch_workers": 6,
+      "branches_by_depth": [
+        0,
+        6,
+        6,
+        6,
+        92,
+        21987,
+        2221212,
+        96942045,
+        1576470404,
+        6702162988,
+        3622787200,
+        81881938,
+        46516,
+        0,
+        0,
+        0
+      ],
+      "roots_exhausted": 0,
+      "distance_count": 147,
+      "pilot_rate": 2211079.2160729757,
+      "pilot_extrapolated_nodes": 11862439994.231514,
+      "checkpoints": [
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 600.503286799998,
+          "best_legal": 14,
+          "minimum_conflicts": 3,
+          "work": {
+            "branch": 1693206528,
+            "repair": 5227606016,
+            "neighborhood": 3489433600
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 1200.7065830999054,
+          "best_legal": 14,
+          "minimum_conflicts": 3,
+          "work": {
+            "branch": 3302899712,
+            "repair": 10035001344,
+            "neighborhood": 6770032640
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 1801.0215803999454,
+          "best_legal": 14,
+          "minimum_conflicts": 3,
+          "work": {
+            "branch": 4712097792,
+            "repair": 13990733824,
+            "neighborhood": 9479362560
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 2401.545748699922,
+          "best_legal": 14,
+          "minimum_conflicts": 3,
+          "work": {
+            "branch": 6200825856,
+            "repair": 18342782976,
+            "neighborhood": 12380536832
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 3002.247604999924,
+          "best_legal": 14,
+          "minimum_conflicts": 3,
+          "work": {
+            "branch": 7088525312,
+            "repair": 20953831424,
+            "neighborhood": 14067308544
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 3602.778881200007,
+          "best_legal": 14,
+          "minimum_conflicts": 3,
+          "work": {
+            "branch": 8143933440,
+            "repair": 23991228416,
+            "neighborhood": 16085299200
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 4203.793138799956,
+          "best_legal": 14,
+          "minimum_conflicts": 3,
+          "work": {
+            "branch": 9015465984,
+            "repair": 26170537984,
+            "neighborhood": 17594791936
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 4804.503428299911,
+          "best_legal": 14,
+          "minimum_conflicts": 3,
+          "work": {
+            "branch": 10369110016,
+            "repair": 30084966400,
+            "neighborhood": 20200394752
+          }
+        }
+      ],
+      "seed_profile": {
+        "pairs": 91,
+        "distinct": 91,
+        "conflicts": 0,
+        "repeats": []
+      },
+      "insertion_scans": 5458626,
+      "restricted": {
+        "shell": "shell_18_repair-00_613079848",
+        "checked_radii": 8,
+        "boundary": {
+          "edge15_18_7_cores": {
+            "cores": 10828,
+            "completed": 10828,
+            "nodes": 107091965,
+            "exhausted": true
+          },
+          "edge15_18_7_reference-cores": {
+            "cores": 10828,
+            "completed": 10828,
+            "nodes": 134114305,
+            "exhausted": true
+          },
+          "edge15_18_6_cores_exact": {
+            "cores": 57206,
+            "completed": 57206,
+            "nodes": 8985198460,
+            "exhausted": true
+          },
+          "edge15_18_6_reference-cores_exact": {
+            "cores": 57206,
+            "completed": 47618,
+            "nodes": 11608735744,
+            "exhausted": false
+          }
+        }
+      }
+    },
+    "19": {
+      "nodes_per_second": 2162777.7081478154,
+      "best_legal": 14,
+      "best_conflicts": 1,
+      "best_candidate_log": "sprint15_19x19.jsonl",
+      "supplemental": {
+        "pilot15": {
+          "work": {
+            "branch": 32012288,
+            "repair": 108929024
+          },
+          "minimum_conflicts": 3,
+          "site_trials": 0
+        },
+        "pilot15_all": {
+          "work": {
+            "branch": 25280512,
+            "repair": 75448320,
+            "neighborhood": 51642368
+          },
+          "minimum_conflicts": 3,
+          "site_trials": 0
+        },
+        "pilot_tabu15": {
+          "work": {
+            "tabu": 1712128
+          },
+          "minimum_conflicts": 1,
+          "site_trials": 169900002
+        },
+        "tabu15": {
+          "work": {
+            "tabu": 105203712
+          },
+          "minimum_conflicts": 1,
+          "site_trials": 10506412529
+        }
+      },
+      "work": {
+        "branch": 11604369408,
+        "repair": 35305158656,
+        "neighborhood": 24623958016
+      },
+      "wall_seconds": 5365.493348799995,
+      "branch_workers": 5,
+      "branches_by_depth": [
+        0,
+        5,
+        5,
+        5,
+        13,
+        2415,
+        300503,
+        17810232,
+        452817677,
+        3808743203,
+        6407694071,
+        912379374,
+        4620695,
+        1210,
+        0,
+        0
+      ],
+      "roots_exhausted": 0,
+      "distance_count": 164,
+      "pilot_rate": 2026631.238971738,
+      "pilot_extrapolated_nodes": 10872876597.083374,
+      "checkpoints": [
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 600.3412861000979,
+          "best_legal": 14,
+          "minimum_conflicts": 1,
+          "work": {
+            "branch": 1644730368,
+            "repair": 5195169792,
+            "neighborhood": 3603652608
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 1200.6075331000611,
+          "best_legal": 14,
+          "minimum_conflicts": 1,
+          "work": {
+            "branch": 3196577792,
+            "repair": 9936838656,
+            "neighborhood": 7009150976
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 1801.0302276000148,
+          "best_legal": 14,
+          "minimum_conflicts": 1,
+          "work": {
+            "branch": 4530905088,
+            "repair": 13862473728,
+            "neighborhood": 9824002048
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 2401.909903199994,
+          "best_legal": 14,
+          "minimum_conflicts": 1,
+          "work": {
+            "branch": 5951113216,
+            "repair": 18209769472,
+            "neighborhood": 12812328960
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 3002.4379432999995,
+          "best_legal": 14,
+          "minimum_conflicts": 1,
+          "work": {
+            "branch": 6795927552,
+            "repair": 20769882112,
+            "neighborhood": 14593490944
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 3603.0757517000893,
+          "best_legal": 14,
+          "minimum_conflicts": 1,
+          "work": {
+            "branch": 7787225088,
+            "repair": 23776849920,
+            "neighborhood": 16703969280
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 4204.033351900056,
+          "best_legal": 14,
+          "minimum_conflicts": 1,
+          "work": {
+            "branch": 8617670656,
+            "repair": 25939570688,
+            "neighborhood": 18247276544
+          }
+        },
+        {
+          "kind": "checkpoint",
+          "wall_seconds": 4804.684650000068,
+          "best_legal": 14,
+          "minimum_conflicts": 1,
+          "work": {
+            "branch": 9912762368,
+            "repair": 29865580544,
+            "neighborhood": 20986034176
+          }
+        }
+      ],
+      "seed_profile": {
+        "pairs": 91,
+        "distinct": 91,
+        "conflicts": 0,
+        "repeats": []
+      },
+      "insertion_scans": 6394005,
+      "restricted": {
+        "shell": "shell_19_neighborhood-00_84996482",
+        "checked_radii": 8,
+        "boundary": {
+          "edge15_19_7_cores": {
+            "cores": 26148,
+            "completed": 26148,
+            "nodes": 1166944127,
+            "exhausted": true
+          },
+          "edge15_19_7_reference-cores": {
+            "cores": 26148,
+            "completed": 26148,
+            "nodes": 1255131545,
+            "exhausted": true
+          }
+        }
+      }
+    }
+  }
+}

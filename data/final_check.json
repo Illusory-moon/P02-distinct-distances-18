@@ -1,0 +1,92 @@
+{
+  "n": 18,
+  "k": 15,
+  "rank_probe_bound": 322,
+  "violations": [],
+  "holes": [],
+  "open": [],
+  "roots": [
+    {
+      "root": 0,
+      "status": "closed",
+      "r1_closed": 310,
+      "r1_max": 309,
+      "shards_committed": 46368,
+      "empty_probes": 307,
+      "pruned_skips": 3
+    },
+    {
+      "root": 1,
+      "status": "closed",
+      "r1_closed": 309,
+      "r1_max": 308,
+      "shards_committed": 46162,
+      "empty_probes": 307,
+      "pruned_skips": 2
+    },
+    {
+      "root": 2,
+      "status": "closed",
+      "r1_closed": 308,
+      "r1_max": 307,
+      "shards_committed": 45815,
+      "empty_probes": 306,
+      "pruned_skips": 2
+    },
+    {
+      "root": 3,
+      "status": "closed",
+      "r1_closed": 307,
+      "r1_max": 306,
+      "shards_committed": 45731,
+      "empty_probes": 305,
+      "pruned_skips": 2
+    },
+    {
+      "root": 4,
+      "status": "closed",
+      "r1_closed": 306,
+      "r1_max": 305,
+      "shards_committed": 45466,
+      "empty_probes": 302,
+      "pruned_skips": 4
+    },
+    {
+      "root": 5,
+      "status": "closed",
+      "r1_closed": 305,
+      "r1_max": 304,
+      "shards_committed": 44626,
+      "empty_probes": 300,
+      "pruned_skips": 5
+    },
+    {
+      "root": 6,
+      "status": "closed",
+      "r1_closed": 304,
+      "r1_max": 303,
+      "shards_committed": 43925,
+      "empty_probes": 299,
+      "pruned_skips": 5
+    },
+    {
+      "root": 7,
+      "status": "closed",
+      "r1_closed": 303,
+      "r1_max": 302,
+      "shards_committed": 43315,
+      "empty_probes": 302,
+      "pruned_skips": 1
+    },
+    {
+      "root": 8,
+      "status": "closed",
+      "r1_closed": 302,
+      "r1_max": 301,
+      "shards_committed": 43383,
+      "empty_probes": 300,
+      "pruned_skips": 2
+    }
+  ]
+}
+COVERAGE OK: violations=0 holes=0 open=0

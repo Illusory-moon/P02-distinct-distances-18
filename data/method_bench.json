@@ -1,0 +1,459 @@
+{
+  "status": "DONE",
+  "grid_size_9": {
+    "baseline_nodes": 663153,
+    "variants": {
+      "branch": {
+        "target_8": {
+          "mode": "branch",
+          "grid_size": 9,
+          "target": 8,
+          "wall_seconds": 0.19761629996355623,
+          "nodes": 13,
+          "nodes_per_second": 1166.7564171602944,
+          "done": {
+            "kind": "done",
+            "seconds": 0.011142,
+            "work": 13,
+            "best": 8,
+            "mode": "branch",
+            "depth_nodes": [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              5,
+              1
+            ],
+            "size_prunes": 4,
+            "distance_prunes": 0,
+            "roots_done": 0,
+            "status": "found"
+          },
+          "found": {
+            "kind": "found",
+            "seconds": 0.010911,
+            "work": 13,
+            "best": 8,
+            "mode": "branch",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                7,
+                3
+              ]
+            ]
+          },
+          "log": "out\\method_branch_8.log",
+          "verification_exit_code": 0,
+          "verification_output": "grid=9x9 points=8 pairs=28 distinct_squared_distances=28\ncross_check=displacements pairs=28 distinct_squared_distances=28\nPASS elapsed_seconds=0.017285\n",
+          "solution": "out\\method_branch_8_solution.json"
+        },
+        "target_9": {
+          "mode": "branch",
+          "grid_size": 9,
+          "target": 9,
+          "wall_seconds": 0.40568130009341985,
+          "nodes": 663153,
+          "nodes_per_second": 1819544.478009993,
+          "done": {
+            "kind": "done",
+            "seconds": 0.364461,
+            "work": 663153,
+            "best": 7,
+            "mode": "branch",
+            "depth_nodes": [
+              0,
+              5,
+              355,
+              10706,
+              103669,
+              308153,
+              230043,
+              10222,
+              0,
+              0
+            ],
+            "size_prunes": 380109,
+            "distance_prunes": 246435,
+            "roots_done": 5,
+            "status": "exhausted"
+          },
+          "found": null,
+          "log": "out\\method_branch_9.log"
+        }
+      },
+      "branch-mod": {
+        "target_8": {
+          "mode": "branch-mod",
+          "grid_size": 9,
+          "target": 8,
+          "wall_seconds": 0.05240180005785078,
+          "nodes": 13,
+          "nodes_per_second": 956.1635775228008,
+          "done": {
+            "kind": "done",
+            "seconds": 0.013596,
+            "work": 13,
+            "best": 8,
+            "mode": "branch-mod",
+            "depth_nodes": [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              5,
+              1
+            ],
+            "size_prunes": 4,
+            "distance_prunes": 0,
+            "roots_done": 0,
+            "status": "found"
+          },
+          "found": {
+            "kind": "found",
+            "seconds": 0.013353,
+            "work": 13,
+            "best": 8,
+            "mode": "branch-mod",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                7,
+                3
+              ]
+            ]
+          },
+          "log": "out\\method_branch-mod_8.log",
+          "verification_exit_code": 0,
+          "verification_output": "grid=9x9 points=8 pairs=28 distinct_squared_distances=28\ncross_check=displacements pairs=28 distinct_squared_distances=28\nPASS elapsed_seconds=0.019946\n",
+          "solution": "out\\method_branch-mod_8_solution.json"
+        },
+        "target_9": {
+          "mode": "branch-mod",
+          "grid_size": 9,
+          "target": 9,
+          "wall_seconds": 0.42603819991927594,
+          "nodes": 624274,
+          "nodes_per_second": 1623857.1008664574,
+          "done": {
+            "kind": "done",
+            "seconds": 0.384439,
+            "work": 624274,
+            "best": 7,
+            "mode": "branch-mod",
+            "depth_nodes": [
+              0,
+              5,
+              355,
+              10636,
+              103594,
+              302672,
+              199691,
+              7321,
+              0,
+              0
+            ],
+            "size_prunes": 344178,
+            "distance_prunes": 246992,
+            "roots_done": 5,
+            "status": "exhausted"
+          },
+          "found": null,
+          "log": "out\\method_branch-mod_9.log"
+        }
+      },
+      "branch-clique": {
+        "target_8": {
+          "mode": "branch-clique",
+          "grid_size": 9,
+          "target": 8,
+          "wall_seconds": 0.0565480999648571,
+          "nodes": 9,
+          "nodes_per_second": 554.4603252833908,
+          "done": {
+            "kind": "done",
+            "seconds": 0.016232,
+            "work": 9,
+            "best": 8,
+            "mode": "branch-clique",
+            "depth_nodes": [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1
+            ],
+            "size_prunes": 0,
+            "distance_prunes": 1,
+            "roots_done": 0,
+            "status": "found"
+          },
+          "found": {
+            "kind": "found",
+            "seconds": 0.015998,
+            "work": 9,
+            "best": 8,
+            "mode": "branch-clique",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                7,
+                3
+              ]
+            ]
+          },
+          "log": "out\\method_branch-clique_8.log",
+          "verification_exit_code": 0,
+          "verification_output": "grid=9x9 points=8 pairs=28 distinct_squared_distances=28\ncross_check=displacements pairs=28 distinct_squared_distances=28\nPASS elapsed_seconds=0.017302\n",
+          "solution": "out\\method_branch-clique_8_solution.json"
+        },
+        "target_9": {
+          "mode": "branch-clique",
+          "grid_size": 9,
+          "target": 9,
+          "wall_seconds": 0.5566736999899149,
+          "nodes": 334687,
+          "nodes_per_second": 647912.5448639273,
+          "done": {
+            "kind": "done",
+            "seconds": 0.516562,
+            "work": 334687,
+            "best": 6,
+            "mode": "branch-clique",
+            "depth_nodes": [
+              0,
+              5,
+              355,
+              10547,
+              98784,
+              212343,
+              12653,
+              0,
+              0,
+              0
+            ],
+            "size_prunes": 114644,
+            "distance_prunes": 208166,
+            "roots_done": 5,
+            "status": "exhausted"
+          },
+          "found": null,
+          "log": "out\\method_branch-clique_9.log"
+        }
+      },
+      "branch-combo": {
+        "target_8": {
+          "mode": "branch-combo",
+          "grid_size": 9,
+          "target": 8,
+          "wall_seconds": 0.056692699901759624,
+          "nodes": 9,
+          "nodes_per_second": 491.4273233591788,
+          "done": {
+            "kind": "done",
+            "seconds": 0.018314,
+            "work": 9,
+            "best": 8,
+            "mode": "branch-combo",
+            "depth_nodes": [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1
+            ],
+            "size_prunes": 0,
+            "distance_prunes": 1,
+            "roots_done": 0,
+            "status": "found"
+          },
+          "found": {
+            "kind": "found",
+            "seconds": 0.018077,
+            "work": 9,
+            "best": 8,
+            "mode": "branch-combo",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                7,
+                3
+              ]
+            ]
+          },
+          "log": "out\\method_branch-combo_8.log",
+          "verification_exit_code": 0,
+          "verification_output": "grid=9x9 points=8 pairs=28 distinct_squared_distances=28\ncross_check=displacements pairs=28 distinct_squared_distances=28\nPASS elapsed_seconds=0.015702\n",
+          "solution": "out\\method_branch-combo_8_solution.json"
+        },
+        "target_9": {
+          "mode": "branch-combo",
+          "grid_size": 9,
+          "target": 9,
+          "wall_seconds": 0.6051797000691295,
+          "nodes": 334187,
+          "nodes_per_second": 592911.7499383468,
+          "done": {
+            "kind": "done",
+            "seconds": 0.563637,
+            "work": 334187,
+            "best": 6,
+            "mode": "branch-combo",
+            "depth_nodes": [
+              0,
+              5,
+              355,
+              10488,
+              98767,
+              211994,
+              12578,
+              0,
+              0,
+              0
+            ],
+            "size_prunes": 114342,
+            "distance_prunes": 207996,
+            "roots_done": 5,
+            "status": "exhausted"
+          },
+          "found": null,
+          "log": "out\\method_branch-combo_9.log"
+        }
+      }
+    }
+  },
+  "grid_size_10_sample": {
+    "label": "HEURISTIC",
+    "grid_size": 10,
+    "target": 10,
+    "blocks": 40,
+    "samples_per_block": 250,
+    "estimated_nodes_mean": 2111953.185416313,
+    "estimated_nodes_standard_error": 37681.8439144595,
+    "worker_nodes": 211666,
+    "log": "out\\method_sample_10.log"
+  }
+}

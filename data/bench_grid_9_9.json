@@ -1,0 +1,617 @@
+{
+  "grid_size": 9,
+  "target": 9,
+  "modes": {
+    "cs_branch": {
+      "wall_seconds": 0.39618899999186397,
+      "nodes": 663153,
+      "nodes_per_second": 1673829.914544872,
+      "runs": [
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "roots_done": 5,
+          "engine_seconds": 0.345914,
+          "point_ids": [],
+          "wall_seconds": 0.38876370002981275,
+          "nodes_per_second": 1705799.6925874134
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "roots_done": 5,
+          "engine_seconds": 0.355579,
+          "point_ids": [],
+          "wall_seconds": 0.39618899999186397,
+          "nodes_per_second": 1673829.914544872
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "roots_done": 5,
+          "engine_seconds": 0.362069,
+          "point_ids": [],
+          "wall_seconds": 0.39988919999450445,
+          "nodes_per_second": 1658341.8607182028
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "roots_done": 5,
+          "engine_seconds": 0.365369,
+          "point_ids": [],
+          "wall_seconds": 0.4030355999711901,
+          "nodes_per_second": 1645395.5929635093
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "roots_done": 5,
+          "engine_seconds": 0.367588,
+          "point_ids": [],
+          "wall_seconds": 0.406017699977383,
+          "nodes_per_second": 1633310.5675859465
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "roots_done": 5,
+          "engine_seconds": 0.347949,
+          "point_ids": [],
+          "wall_seconds": 0.3840356000000611,
+          "nodes_per_second": 1726800.8486710463
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "roots_done": 5,
+          "engine_seconds": 0.347899,
+          "point_ids": [],
+          "wall_seconds": 0.38540299993474036,
+          "nodes_per_second": 1720674.2036577053
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "roots_done": 5,
+          "engine_seconds": 0.349799,
+          "point_ids": [],
+          "wall_seconds": 0.3877346001099795,
+          "nodes_per_second": 1710327.1150212002
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "roots_done": 5,
+          "engine_seconds": 0.358933,
+          "point_ids": [],
+          "wall_seconds": 0.40017150004860014,
+          "nodes_per_second": 1657171.9873090943
+        }
+      ]
+    },
+    "branch": {
+      "wall_seconds": 0.09961520007345825,
+      "nodes": 663153,
+      "nodes_per_second": 6657146.695594423,
+      "runs": [
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "engine_seconds": 0.0867469,
+          "roots_done": 5,
+          "mask_prunes": 0,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.10158359992783517,
+          "nodes_per_second": 6528150.217860982
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "engine_seconds": 0.0872913,
+          "roots_done": 5,
+          "mask_prunes": 0,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09961520007345825,
+          "nodes_per_second": 6657146.695594423
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "engine_seconds": 0.0904542,
+          "roots_done": 5,
+          "mask_prunes": 0,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.10300460003782064,
+          "nodes_per_second": 6438091.112013515
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "engine_seconds": 0.087847,
+          "roots_done": 5,
+          "mask_prunes": 0,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09994370001368225,
+          "nodes_per_second": 6635265.653655155
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "engine_seconds": 0.0872244,
+          "roots_done": 5,
+          "mask_prunes": 0,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09919440001249313,
+          "nodes_per_second": 6685387.4807093805
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "engine_seconds": 0.0869338,
+          "roots_done": 5,
+          "mask_prunes": 0,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09876640001311898,
+          "nodes_per_second": 6714358.323396564
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "engine_seconds": 0.0878008,
+          "roots_done": 5,
+          "mask_prunes": 0,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09888810000848025,
+          "nodes_per_second": 6706095.070520423
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "engine_seconds": 0.0875653,
+          "roots_done": 5,
+          "mask_prunes": 0,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09851810010150075,
+          "nodes_per_second": 6731280.84399486
+        },
+        {
+          "status": "exhausted",
+          "nodes": 663153,
+          "engine_seconds": 0.0900058,
+          "roots_done": 5,
+          "mask_prunes": 0,
+          "depth_nodes": [
+            0,
+            5,
+            355,
+            10706,
+            103669,
+            308153,
+            230043,
+            10222,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.10716830007731915,
+          "nodes_per_second": 6187958.561641384
+        }
+      ]
+    },
+    "mask": {
+      "wall_seconds": 0.09366330003831536,
+      "nodes": 277605,
+      "nodes_per_second": 2963860.977420597,
+      "runs": [
+        {
+          "status": "exhausted",
+          "nodes": 277605,
+          "engine_seconds": 0.0803734,
+          "roots_done": 5,
+          "mask_prunes": 290560,
+          "depth_nodes": [
+            0,
+            5,
+            340,
+            9695,
+            80340,
+            160425,
+            26765,
+            35,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09932739997748286,
+          "nodes_per_second": 2794848.1492813868
+        },
+        {
+          "status": "exhausted",
+          "nodes": 277605,
+          "engine_seconds": 0.0816051,
+          "roots_done": 5,
+          "mask_prunes": 290560,
+          "depth_nodes": [
+            0,
+            5,
+            340,
+            9695,
+            80340,
+            160425,
+            26765,
+            35,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09366330003831536,
+          "nodes_per_second": 2963860.977420597
+        },
+        {
+          "status": "exhausted",
+          "nodes": 277605,
+          "engine_seconds": 0.0815692,
+          "roots_done": 5,
+          "mask_prunes": 290560,
+          "depth_nodes": [
+            0,
+            5,
+            340,
+            9695,
+            80340,
+            160425,
+            26765,
+            35,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09369890007656068,
+          "nodes_per_second": 2962734.8856088067
+        },
+        {
+          "status": "exhausted",
+          "nodes": 277605,
+          "engine_seconds": 0.0823203,
+          "roots_done": 5,
+          "mask_prunes": 290560,
+          "depth_nodes": [
+            0,
+            5,
+            340,
+            9695,
+            80340,
+            160425,
+            26765,
+            35,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09366199991200119,
+          "nodes_per_second": 2963902.118904357
+        },
+        {
+          "status": "exhausted",
+          "nodes": 277605,
+          "engine_seconds": 0.0813956,
+          "roots_done": 5,
+          "mask_prunes": 290560,
+          "depth_nodes": [
+            0,
+            5,
+            340,
+            9695,
+            80340,
+            160425,
+            26765,
+            35,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.0928505000192672,
+          "nodes_per_second": 2989806.1932073045
+        },
+        {
+          "status": "exhausted",
+          "nodes": 277605,
+          "engine_seconds": 0.0801107,
+          "roots_done": 5,
+          "mask_prunes": 290560,
+          "depth_nodes": [
+            0,
+            5,
+            340,
+            9695,
+            80340,
+            160425,
+            26765,
+            35,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09179679991211742,
+          "nodes_per_second": 3024125.026861153
+        },
+        {
+          "status": "exhausted",
+          "nodes": 277605,
+          "engine_seconds": 0.0819903,
+          "roots_done": 5,
+          "mask_prunes": 290560,
+          "depth_nodes": [
+            0,
+            5,
+            340,
+            9695,
+            80340,
+            160425,
+            26765,
+            35,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09423659997992218,
+          "nodes_per_second": 2945829.964781686
+        },
+        {
+          "status": "exhausted",
+          "nodes": 277605,
+          "engine_seconds": 0.0818986,
+          "roots_done": 5,
+          "mask_prunes": 290560,
+          "depth_nodes": [
+            0,
+            5,
+            340,
+            9695,
+            80340,
+            160425,
+            26765,
+            35,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09274210000876337,
+          "nodes_per_second": 2993300.7768183877
+        },
+        {
+          "status": "exhausted",
+          "nodes": 277605,
+          "engine_seconds": 0.0829101,
+          "roots_done": 5,
+          "mask_prunes": 290560,
+          "depth_nodes": [
+            0,
+            5,
+            340,
+            9695,
+            80340,
+            160425,
+            26765,
+            35,
+            0,
+            0
+          ],
+          "point_ids": [],
+          "wall_seconds": 0.09559779998380691,
+          "nodes_per_second": 2903884.8179249195
+        }
+      ]
+    }
+  },
+  "aggregate": "median outer process wall_seconds",
+  "repeats": 9,
+  "host": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "python": "3.12.10"
+}

@@ -1,0 +1,198 @@
+{
+  "greedy_histogram": {
+    "8": 28,
+    "9": 4693,
+    "10": 33685,
+    "11": 20033,
+    "12": 950,
+    "13": 3
+  },
+  "greedy_restarts_per_minute_using_wall_seconds": 2520910.4939094745,
+  "greedy_best_verification": {
+    "exit_code": 0,
+    "output": "grid=18x18 points=13 pairs=78 distinct_squared_distances=78\ncross_check=displacements pairs=78 distinct_squared_distances=78\nPASS elapsed_seconds=0.007088\n"
+  },
+  "branch_depth_nodes": [
+    0,
+    9,
+    9,
+    9,
+    9,
+    9,
+    12,
+    767,
+    51906,
+    944128,
+    2853192,
+    540476,
+    3107,
+    3,
+    1
+  ],
+  "branch_size_prunes": 3452375,
+  "branch_distance_prunes": 562123,
+  "branch_roots_exhausted": 0,
+  "winner_milestones": [
+    {
+      "seconds": 0.010862,
+      "work": 1,
+      "best": 1
+    },
+    {
+      "seconds": 0.033447,
+      "work": 2,
+      "best": 2
+    },
+    {
+      "seconds": 0.033851,
+      "work": 3,
+      "best": 3
+    },
+    {
+      "seconds": 0.034089,
+      "work": 4,
+      "best": 4
+    },
+    {
+      "seconds": 0.034292,
+      "work": 5,
+      "best": 5
+    },
+    {
+      "seconds": 0.034486,
+      "work": 6,
+      "best": 6
+    },
+    {
+      "seconds": 0.034668,
+      "work": 7,
+      "best": 7
+    },
+    {
+      "seconds": 0.034815,
+      "work": 8,
+      "best": 8
+    },
+    {
+      "seconds": 0.034916,
+      "work": 9,
+      "best": 9
+    },
+    {
+      "seconds": 0.034967,
+      "work": 10,
+      "best": 10
+    },
+    {
+      "seconds": 0.034997,
+      "work": 11,
+      "best": 11
+    },
+    {
+      "seconds": 0.03531,
+      "work": 124,
+      "best": 12
+    },
+    {
+      "seconds": 0.049568,
+      "work": 9212,
+      "best": 13
+    },
+    {
+      "seconds": 0.992608,
+      "work": 514725,
+      "best": 14
+    }
+  ],
+  "estimate": {
+    "label": "HEURISTIC",
+    "target": 15,
+    "target_pairs": 105,
+    "target_search_executed": false,
+    "grid_collision_rates": {
+      "distance_count": 147,
+      "shared_collisions": 169052,
+      "disjoint_collisions": 15552251,
+      "p_shared": 0.010033371768912667,
+      "p_disjoint": 0.011502038240031568
+    },
+    "aggregate_nodes_per_second": 3108153.0676771677,
+    "single_worker_nodes_per_second": 518558.1820819497,
+    "scenarios": [
+      {
+        "collision_mean_multiplier": 1.15,
+        "estimated_nodes": 2226532767414.26,
+        "estimated_nodes_by_depth": [
+          9.0,
+          2754.0,
+          407261.6331408693,
+          35729827.758630596,
+          1836901236.3781147,
+          48850446173.6573,
+          524077860243.02893,
+          1367996218665.9053,
+          282319078993.08,
+          1415578499.4052472,
+          543627.5696867667,
+          122.78620183742932,
+          0.05686711974414953,
+          0.0001316747639201141,
+          3.8005883071507326e-06
+        ],
+        "parallel_days": 8.29111521128033,
+        "single_worker_days": 49.69559071451166
+      },
+      {
+        "collision_mean_multiplier": 1.0,
+        "estimated_nodes": 6615703202621.683,
+        "estimated_nodes_by_depth": [
+          9.0,
+          2754.0,
+          409253.92449155136,
+          36654086.946101256,
+          1989538366.7594502,
+          59460852982.590675,
+          806621254571.7006,
+          3460622329553.308,
+          2216793849860.2495,
+          70035546767.5249,
+          142649939.7905993,
+          114327.23473444312,
+          147.86159618219327,
+          0.7571324454871722,
+          0.03470419080235777
+        ],
+        "parallel_days": 24.63541442521567,
+        "single_worker_days": 147.66065133098542
+      },
+      {
+        "collision_mean_multiplier": 0.85,
+        "estimated_nodes": 24892928629975.14,
+        "estimated_nodes_by_depth": [
+          9.0,
+          2754.0,
+          411255.260972003,
+          37600596.45869981,
+          2153948436.6902966,
+          72179587015.16455,
+          1223273802192.0396,
+          8128039687391.177,
+          13144878433626.988,
+          2291934349578.501,
+          30329304817.568962,
+          101115805.33118036,
+          381828.47126663954,
+          4351.594211698879,
+          316.893270702454
+        ],
+        "parallel_days": 92.69575648643593,
+        "single_worker_days": 555.6032280258959
+      }
+    ],
+    "regression_check": {
+      "predicted_9x9_nodes": 1960217.6279490774,
+      "observed_9x9_nodes": 663153,
+      "predicted_over_observed": 2.9559055420831655
+    }
+  }
+}
