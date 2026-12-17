@@ -17,6 +17,12 @@ For $n\ge1$, let $a(n)$ be the maximum $|S|$ over $S\subseteq\{0,\dots,n-1\}^2$ 
 $\|p-q\|^2\neq \|p'-q'\|^2$ for all unordered pairs $\{p,q\}\neq\{p',q'\}\subset S$.
 Determine $a(18)$ (see [problem.md](problem.md), [OEIS A271490](https://oeis.org/A271490)).
 
+## Figure
+
+![14-point witness](figures/a18_14points.png)
+
+![Distribution of the 91 squared distances](figures/a18_distances_hist.png)
+
 ## Result and evidence
 
 - **Lower bound $a(18)\ge14$**: the 14-point witness
@@ -68,6 +74,8 @@ problem.md, REPORT.md        problem statement; full round-by-round report
 METHOD.md, METHOD2.md        pruning methods; wall-clock calibration
 docs/                        verification reviews, OEIS submission draft
 src/                         engine (C++/C#), verifier, benchmark and runner scripts
+scripts/plot_a18.py          visualization of the 14-point witness (needs Pillow)
+figures/                     rendered figures
 src/runner/                  resumable sharded scheduler + tkinter GUI (启动.bat)
 data/                        14-point witness, candidates, benchmarks, final check,
                              compressed ledger (ledger.jsonl.gz)
